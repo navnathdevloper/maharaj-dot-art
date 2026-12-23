@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Particle Reel</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh;
+      display: flex; flex-direction: column; align-items: center;
+      gap: 14px; padding: 18px;
+      background: radial-gradient(circle at 50% 0%, #2a1408, #08080c 65%);
+      color: #ffd9a0; font-family: 'Segoe UI', sans-serif; text-align: center;
+    }
+    h1 { margin: 0; font-size: 26px; letter-spacing: 1px; }
+    p { margin: 0; opacity: .7; font-size: 14px; }
+    canvas {
+      height: 76vh; max-width: 100%;
+      border-radius: 14px;
+      box-shadow: 0 0 40px rgba(255, 140, 30, .25);
+    }
+    button {
+      padding: 12px 26px; font-size: 16px; cursor: pointer;
+      color: #1a0c04; background: linear-gradient(135deg, #ffb347, #ff7a00);
+      border: 0; border-radius: 30px; font-weight: 600;
+    }
+    button:disabled { opacity: .6; cursor: wait; }
+  </style>
+</head>
+<body>
+  <h1>Particle Reel</h1>
+  <p>फोटोचे चमकते ठिपक्यांचे ॲनिमेशन</p>
+  <canvas id="c" width="720" height="1280"></canvas>
+  <button id="rec">रील रेकॉर्ड करा (१५ सेकंद)</button>
+  <script src="script.js"></script>
+</body>
+</html>
